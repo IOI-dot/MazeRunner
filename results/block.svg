@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1026" height="398" viewBox="0 0 1026 398" font-family="Arial, sans-serif" fill="#111">
+<rect width="1026" height="398" fill="white"/>
+<text x="20" y="25" font-size="16">MazeRunner | WL 7 | Vias 4 | Cost 15</text>
+<text x="30" y="57" font-size="15">M1: east-west</text>
+<line x1="45" y1="253" x2="45" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="275" font-size="10">0</text>
+<line x1="73" y1="253" x2="73" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="70" y="275" font-size="10">1</text>
+<line x1="101" y1="253" x2="101" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="98" y="275" font-size="10">2</text>
+<line x1="129" y1="253" x2="129" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="126" y="275" font-size="10">3</text>
+<line x1="157" y1="253" x2="157" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="154" y="275" font-size="10">4</text>
+<line x1="185" y1="253" x2="185" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="182" y="275" font-size="10">5</text>
+<line x1="213" y1="253" x2="213" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="210" y="275" font-size="10">6</text>
+<line x1="241" y1="253" x2="241" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="238" y="275" font-size="10">7</text>
+<line x1="269" y1="253" x2="269" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="266" y="275" font-size="10">8</text>
+<line x1="297" y1="253" x2="297" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="294" y="275" font-size="10">9</text>
+<line x1="45" y1="253" x2="297" y2="253" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="257" font-size="10">0</text>
+<line x1="45" y1="225" x2="297" y2="225" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="229" font-size="10">1</text>
+<line x1="45" y1="197" x2="297" y2="197" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="201" font-size="10">2</text>
+<line x1="45" y1="169" x2="297" y2="169" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="173" font-size="10">3</text>
+<line x1="45" y1="141" x2="297" y2="141" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="145" font-size="10">4</text>
+<line x1="45" y1="113" x2="297" y2="113" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="117" font-size="10">5</text>
+<line x1="45" y1="85" x2="297" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="89" font-size="10">6</text>
+<text x="372" y="57" font-size="15">M2: north-south</text>
+<line x1="387" y1="253" x2="387" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="384" y="275" font-size="10">0</text>
+<line x1="415" y1="253" x2="415" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="412" y="275" font-size="10">1</text>
+<line x1="443" y1="253" x2="443" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="440" y="275" font-size="10">2</text>
+<line x1="471" y1="253" x2="471" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="468" y="275" font-size="10">3</text>
+<line x1="499" y1="253" x2="499" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="496" y="275" font-size="10">4</text>
+<line x1="527" y1="253" x2="527" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="524" y="275" font-size="10">5</text>
+<line x1="555" y1="253" x2="555" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="552" y="275" font-size="10">6</text>
+<line x1="583" y1="253" x2="583" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="580" y="275" font-size="10">7</text>
+<line x1="611" y1="253" x2="611" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="608" y="275" font-size="10">8</text>
+<line x1="639" y1="253" x2="639" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="636" y="275" font-size="10">9</text>
+<line x1="387" y1="253" x2="639" y2="253" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="362" y="257" font-size="10">0</text>
+<line x1="387" y1="225" x2="639" y2="225" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="362" y="229" font-size="10">1</text>
+<line x1="387" y1="197" x2="639" y2="197" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="362" y="201" font-size="10">2</text>
+<line x1="387" y1="169" x2="639" y2="169" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="362" y="173" font-size="10">3</text>
+<line x1="387" y1="141" x2="639" y2="141" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="362" y="145" font-size="10">4</text>
+<line x1="387" y1="113" x2="639" y2="113" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="362" y="117" font-size="10">5</text>
+<line x1="387" y1="85" x2="639" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="362" y="89" font-size="10">6</text>
+<text x="714" y="57" font-size="15">M3: east-west</text>
+<line x1="729" y1="253" x2="729" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="726" y="275" font-size="10">0</text>
+<line x1="757" y1="253" x2="757" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="754" y="275" font-size="10">1</text>
+<line x1="785" y1="253" x2="785" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="782" y="275" font-size="10">2</text>
+<line x1="813" y1="253" x2="813" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="810" y="275" font-size="10">3</text>
+<line x1="841" y1="253" x2="841" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="838" y="275" font-size="10">4</text>
+<line x1="869" y1="253" x2="869" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="866" y="275" font-size="10">5</text>
+<line x1="897" y1="253" x2="897" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="894" y="275" font-size="10">6</text>
+<line x1="925" y1="253" x2="925" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="922" y="275" font-size="10">7</text>
+<line x1="953" y1="253" x2="953" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="950" y="275" font-size="10">8</text>
+<line x1="981" y1="253" x2="981" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="978" y="275" font-size="10">9</text>
+<line x1="729" y1="253" x2="981" y2="253" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="704" y="257" font-size="10">0</text>
+<line x1="729" y1="225" x2="981" y2="225" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="704" y="229" font-size="10">1</text>
+<line x1="729" y1="197" x2="981" y2="197" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="704" y="201" font-size="10">2</text>
+<line x1="729" y1="169" x2="981" y2="169" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="704" y="173" font-size="10">3</text>
+<line x1="729" y1="141" x2="981" y2="141" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="704" y="145" font-size="10">4</text>
+<line x1="729" y1="113" x2="981" y2="113" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="704" y="117" font-size="10">5</text>
+<line x1="729" y1="85" x2="981" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round"/>
+<text x="704" y="89" font-size="10">6</text>
+<rect x="145" y="241" width="24" height="24" fill="#aaa"/>
+<rect x="145" y="213" width="24" height="24" fill="#aaa"/>
+<rect x="145" y="185" width="24" height="24" fill="#aaa"/>
+<rect x="145" y="157" width="24" height="24" fill="#aaa"/>
+<rect x="145" y="129" width="24" height="24" fill="#aaa"/>
+<rect x="145" y="101" width="24" height="24" fill="#aaa"/>
+<rect x="145" y="73" width="24" height="24" fill="#aaa"/>
+<rect x="515" y="185" width="24" height="24" fill="#aaa"/>
+<rect x="515" y="157" width="24" height="24" fill="#aaa"/>
+<rect x="515" y="129" width="24" height="24" fill="#aaa"/>
+<rect x="543" y="185" width="24" height="24" fill="#aaa"/>
+<rect x="543" y="157" width="24" height="24" fill="#aaa"/>
+<rect x="543" y="129" width="24" height="24" fill="#aaa"/>
+<circle cx="73" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5"/>
+<circle cx="415" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5"/>
+<circle cx="415" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5"/>
+<circle cx="757" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5"/>
+<line x1="757" y1="197" x2="785" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round"/>
+<line x1="785" y1="197" x2="813" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round"/>
+<line x1="813" y1="197" x2="841" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round"/>
+<line x1="841" y1="197" x2="869" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round"/>
+<line x1="869" y1="197" x2="897" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round"/>
+<line x1="897" y1="197" x2="925" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round"/>
+<circle cx="925" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5"/>
+<circle cx="583" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5"/>
+<circle cx="583" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5"/>
+<circle cx="241" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5"/>
+<line x1="241" y1="197" x2="269" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round"/>
+<rect x="69" y="193" width="8" height="8" fill="hsl(0.0,70%,35%)" stroke="#111"/>
+<text x="80" y="190" font-size="10">B.1</text>
+<rect x="265" y="193" width="8" height="8" fill="hsl(0.0,70%,35%)" stroke="#111"/>
+<text x="276" y="190" font-size="10">B.2</text>
+<text x="20" y="323" font-size="12">Squares: pins | Rings: vias | Grey: blocked points</text>
+<line x1="25" y1="339" x2="49" y2="339" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round"/>
+<text x="58" y="343" font-size="12">B</text>
+<text x="140" y="343" font-size="12">Pins 2 | WL 7 | Vias 4</text>
+</svg>

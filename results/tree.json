@@ -1,0 +1,20 @@
+{
+  "wirelength": 16,
+  "vias": 2,
+  "via_cost": 2,
+  "cost": 20,
+  "net_order": [
+    "T"
+  ],
+  "attempts": 1,
+  "ripups": 0,
+  "branch_labels": {
+    "T": [
+      226,
+      227,
+      228
+    ]
+  },
+  "total_labels": 681,
+  "seconds": 0.0011
+}

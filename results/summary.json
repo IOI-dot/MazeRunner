@@ -1,0 +1,282 @@
+{
+  "machine": {
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "python": "3.12.16"
+  },
+  "cases": {
+    "open": {
+      "wirelength": 8,
+      "vias": 2,
+      "via_cost": 3,
+      "cost": 14,
+      "net_order": [
+        "A"
+      ],
+      "attempts": 1,
+      "ripups": 0,
+      "branch_labels": {
+        "A": [
+          144
+        ]
+      },
+      "total_labels": 144,
+      "seconds": 0.0003
+    },
+    "block": {
+      "wirelength": 7,
+      "vias": 4,
+      "via_cost": 2,
+      "cost": 15,
+      "net_order": [
+        "B"
+      ],
+      "attempts": 1,
+      "ripups": 0,
+      "branch_labels": {
+        "B": [
+          197
+        ]
+      },
+      "total_labels": 197,
+      "seconds": 0.0004
+    },
+    "tree": {
+      "wirelength": 16,
+      "vias": 2,
+      "via_cost": 2,
+      "cost": 20,
+      "net_order": [
+        "T"
+      ],
+      "attempts": 1,
+      "ripups": 0,
+      "branch_labels": {
+        "T": [
+          226,
+          227,
+          228
+        ]
+      },
+      "total_labels": 681,
+      "seconds": 0.0011
+    },
+    "multi": {
+      "wirelength": 73,
+      "vias": 23,
+      "via_cost": 2,
+      "cost": 119,
+      "net_order": [
+        "N2",
+        "N3",
+        "N5",
+        "N4",
+        "N1",
+        "N6"
+      ],
+      "attempts": 240,
+      "ripups": 760,
+      "branch_labels": {
+        "N2": [
+          226
+        ],
+        "N3": [
+          220,
+          221
+        ],
+        "N5": [
+          200,
+          201,
+          202
+        ],
+        "N4": [
+          176,
+          177
+        ],
+        "N1": [
+          146
+        ],
+        "N6": [
+          122
+        ]
+      },
+      "total_labels": 314940,
+      "seconds": 0.4754,
+      "reference_cost": 130,
+      "bound": 149.5
+    },
+    "bus": {
+      "wirelength": 128,
+      "vias": 34,
+      "via_cost": 2,
+      "cost": 196,
+      "net_order": [
+        "N3",
+        "N7",
+        "N1",
+        "N9",
+        "N8",
+        "N4",
+        "N5",
+        "N2",
+        "N6"
+      ],
+      "attempts": 240,
+      "ripups": 1399,
+      "branch_labels": {
+        "N3": [
+          515
+        ],
+        "N7": [
+          504
+        ],
+        "N1": [
+          487,
+          488
+        ],
+        "N9": [
+          474,
+          475
+        ],
+        "N8": [
+          459
+        ],
+        "N4": [
+          439,
+          441,
+          442
+        ],
+        "N5": [
+          406
+        ],
+        "N2": [
+          389,
+          390,
+          391
+        ],
+        "N6": [
+          340,
+          343
+        ]
+      },
+      "total_labels": 1254248,
+      "seconds": 1.9406,
+      "reference_cost": 232,
+      "bound": 266.8
+    },
+    "bus_via1": {
+      "wirelength": 124,
+      "vias": 38,
+      "via_cost": 1,
+      "cost": 162,
+      "net_order": [
+        "N1",
+        "N9",
+        "N8",
+        "N7",
+        "N3",
+        "N2",
+        "N4",
+        "N6",
+        "N5"
+      ],
+      "attempts": 240,
+      "ripups": 1434,
+      "branch_labels": {
+        "N1": [
+          515,
+          516
+        ],
+        "N9": [
+          502,
+          503
+        ],
+        "N8": [
+          486
+        ],
+        "N7": [
+          465
+        ],
+        "N3": [
+          448
+        ],
+        "N2": [
+          438,
+          439,
+          440
+        ],
+        "N4": [
+          398,
+          400,
+          401
+        ],
+        "N6": [
+          365,
+          368
+        ],
+        "N5": [
+          320
+        ]
+      },
+      "total_labels": 1299386,
+      "seconds": 2.151
+    },
+    "bus_via5": {
+      "wirelength": 132,
+      "vias": 33,
+      "via_cost": 5,
+      "cost": 297,
+      "net_order": [
+        "N1",
+        "N7",
+        "N4",
+        "N9",
+        "N3",
+        "N6",
+        "N2",
+        "N5",
+        "N8"
+      ],
+      "attempts": 240,
+      "ripups": 1453,
+      "branch_labels": {
+        "N1": [
+          515,
+          516
+        ],
+        "N7": [
+          501
+        ],
+        "N4": [
+          485,
+          486,
+          487
+        ],
+        "N9": [
+          466,
+          467
+        ],
+        "N3": [
+          451
+        ],
+        "N6": [
+          440,
+          441
+        ],
+        "N2": [
+          425,
+          426,
+          427
+        ],
+        "N5": [
+          368
+        ],
+        "N8": [
+          354
+        ]
+      },
+      "total_labels": 1282412,
+      "seconds": 2.0563
+    }
+  }
+}

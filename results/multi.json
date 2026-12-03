@@ -1,0 +1,44 @@
+{
+  "wirelength": 73,
+  "vias": 23,
+  "via_cost": 2,
+  "cost": 119,
+  "net_order": [
+    "N2",
+    "N3",
+    "N5",
+    "N4",
+    "N1",
+    "N6"
+  ],
+  "attempts": 240,
+  "ripups": 760,
+  "branch_labels": {
+    "N2": [
+      226
+    ],
+    "N3": [
+      220,
+      221
+    ],
+    "N5": [
+      200,
+      201,
+      202
+    ],
+    "N4": [
+      176,
+      177
+    ],
+    "N1": [
+      146
+    ],
+    "N6": [
+      122
+    ]
+  },
+  "total_labels": 314940,
+  "seconds": 0.4754,
+  "reference_cost": 130,
+  "bound": 149.5
+}
