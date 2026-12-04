@@ -1,0 +1,90 @@
+{
+  "net": "N4",
+  "branch": 3,
+  "target": [
+    15,
+    6,
+    1
+  ],
+  "with_dr3": 9,
+  "without_dr3": 5,
+  "extra_cost": 4,
+  "route": [
+    [
+      12,
+      4,
+      3
+    ],
+    [
+      13,
+      4,
+      3
+    ],
+    [
+      14,
+      4,
+      3
+    ],
+    [
+      14,
+      4,
+      2
+    ],
+    [
+      14,
+      5,
+      2
+    ],
+    [
+      14,
+      6,
+      2
+    ],
+    [
+      14,
+      6,
+      1
+    ],
+    [
+      15,
+      6,
+      1
+    ]
+  ],
+  "relaxed_route": [
+    [
+      12,
+      6,
+      2
+    ],
+    [
+      12,
+      6,
+      1
+    ],
+    [
+      13,
+      6,
+      1
+    ],
+    [
+      14,
+      6,
+      1
+    ],
+    [
+      15,
+      6,
+      1
+    ]
+  ],
+  "conflicting_vias": [
+    [
+      11,
+      6,
+      1,
+      "N7"
+    ]
+  ],
+  "comparison": "Same existing tree, other-net occupancy, protected pins and via cost. Only DR3 changes. Pictures show the routing prefix, with pending pins still marked."
+}

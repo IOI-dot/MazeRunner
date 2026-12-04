@@ -1,0 +1,20 @@
+.grid 40 24
+.via_cost 3
+.net R0 0 0 39 0
+.net R1 0 1 39 1
+.net R2 0 2 39 2
+.net R3 0 3 39 3
+.net R4 0 4 39 4
+.net R5 0 5 39 5
+.net R6 0 6 39 6
+.net R7 0 7 39 7
+.net R8 0 8 39 8
+.net R9 0 9 39 9
+.net R10 0 10 39 10
+.net R11 0 11 39 11
+.net R12 0 12 39 12
+.net R13 0 13 39 13
+.net R14 0 14 39 14
+.net R15 0 15 39 15
+.net R16 0 16 39 16
+.net R17 0 17 39 17

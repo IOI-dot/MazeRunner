@@ -1,0 +1,93 @@
+{
+  "stats": {
+    "success": true,
+    "attempts": 1,
+    "ripups": 0,
+    "total_labels": 144,
+    "total_expanded": 144,
+    "seconds": 0.00043,
+    "layers": 3,
+    "diagonal": false,
+    "wirelength": 8.0,
+    "vias": 2,
+    "cost": 14.0,
+    "net_order": [
+      "A"
+    ],
+    "branch_counts": {
+      "A": [
+        {
+          "labelled": 144,
+          "expanded": 144
+        }
+      ]
+    },
+    "max_layer_used": 2,
+    "width": 8,
+    "height": 6,
+    "nets": 1,
+    "via_cost": 3,
+    "original_rules_valid": true
+  },
+  "routes": {
+    "A": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          1
+        ],
+        [
+          6,
+          4,
+          1
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1530" height="638" viewBox="0 0 1530 638" font-family="Arial, sans-serif" fill="#111">
+<ns0:rect width="1530" height="638" fill="white" />
+<ns0:text x="20" y="25" font-size="16">DR3 enabled: N4, branch 3</ns0:text>
+<ns0:text x="30" y="57" font-size="15">M1: east-west</ns0:text>
+<ns0:line x1="45" y1="393" x2="45" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="42" y="415" font-size="10">0</ns0:text>
+<ns0:line x1="73" y1="393" x2="73" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="70" y="415" font-size="10">1</ns0:text>
+<ns0:line x1="101" y1="393" x2="101" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="98" y="415" font-size="10">2</ns0:text>
+<ns0:line x1="129" y1="393" x2="129" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="126" y="415" font-size="10">3</ns0:text>
+<ns0:line x1="157" y1="393" x2="157" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="154" y="415" font-size="10">4</ns0:text>
+<ns0:line x1="185" y1="393" x2="185" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="182" y="415" font-size="10">5</ns0:text>
+<ns0:line x1="213" y1="393" x2="213" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="210" y="415" font-size="10">6</ns0:text>
+<ns0:line x1="241" y1="393" x2="241" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="238" y="415" font-size="10">7</ns0:text>
+<ns0:line x1="269" y1="393" x2="269" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="266" y="415" font-size="10">8</ns0:text>
+<ns0:line x1="297" y1="393" x2="297" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="294" y="415" font-size="10">9</ns0:text>
+<ns0:line x1="325" y1="393" x2="325" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="322" y="415" font-size="10">10</ns0:text>
+<ns0:line x1="353" y1="393" x2="353" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="350" y="415" font-size="10">11</ns0:text>
+<ns0:line x1="381" y1="393" x2="381" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="378" y="415" font-size="10">12</ns0:text>
+<ns0:line x1="409" y1="393" x2="409" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="406" y="415" font-size="10">13</ns0:text>
+<ns0:line x1="437" y1="393" x2="437" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="434" y="415" font-size="10">14</ns0:text>
+<ns0:line x1="465" y1="393" x2="465" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="462" y="415" font-size="10">15</ns0:text>
+<ns0:line x1="45" y1="393" x2="465" y2="393" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="397" font-size="10">0</ns0:text>
+<ns0:line x1="45" y1="365" x2="465" y2="365" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="369" font-size="10">1</ns0:text>
+<ns0:line x1="45" y1="337" x2="465" y2="337" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="341" font-size="10">2</ns0:text>
+<ns0:line x1="45" y1="309" x2="465" y2="309" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="313" font-size="10">3</ns0:text>
+<ns0:line x1="45" y1="281" x2="465" y2="281" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="285" font-size="10">4</ns0:text>
+<ns0:line x1="45" y1="253" x2="465" y2="253" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="257" font-size="10">5</ns0:text>
+<ns0:line x1="45" y1="225" x2="465" y2="225" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="229" font-size="10">6</ns0:text>
+<ns0:line x1="45" y1="197" x2="465" y2="197" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="201" font-size="10">7</ns0:text>
+<ns0:line x1="45" y1="169" x2="465" y2="169" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="173" font-size="10">8</ns0:text>
+<ns0:line x1="45" y1="141" x2="465" y2="141" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="145" font-size="10">9</ns0:text>
+<ns0:line x1="45" y1="113" x2="465" y2="113" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="117" font-size="10">10</ns0:text>
+<ns0:line x1="45" y1="85" x2="465" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="20" y="89" font-size="10">11</ns0:text>
+<ns0:text x="540" y="57" font-size="15">M2: north-south</ns0:text>
+<ns0:line x1="555" y1="393" x2="555" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="552" y="415" font-size="10">0</ns0:text>
+<ns0:line x1="583" y1="393" x2="583" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="580" y="415" font-size="10">1</ns0:text>
+<ns0:line x1="611" y1="393" x2="611" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="608" y="415" font-size="10">2</ns0:text>
+<ns0:line x1="639" y1="393" x2="639" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="636" y="415" font-size="10">3</ns0:text>
+<ns0:line x1="667" y1="393" x2="667" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="664" y="415" font-size="10">4</ns0:text>
+<ns0:line x1="695" y1="393" x2="695" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="692" y="415" font-size="10">5</ns0:text>
+<ns0:line x1="723" y1="393" x2="723" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="720" y="415" font-size="10">6</ns0:text>
+<ns0:line x1="751" y1="393" x2="751" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="748" y="415" font-size="10">7</ns0:text>
+<ns0:line x1="779" y1="393" x2="779" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="776" y="415" font-size="10">8</ns0:text>
+<ns0:line x1="807" y1="393" x2="807" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="804" y="415" font-size="10">9</ns0:text>
+<ns0:line x1="835" y1="393" x2="835" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="832" y="415" font-size="10">10</ns0:text>
+<ns0:line x1="863" y1="393" x2="863" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="860" y="415" font-size="10">11</ns0:text>
+<ns0:line x1="891" y1="393" x2="891" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="888" y="415" font-size="10">12</ns0:text>
+<ns0:line x1="919" y1="393" x2="919" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="916" y="415" font-size="10">13</ns0:text>
+<ns0:line x1="947" y1="393" x2="947" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="944" y="415" font-size="10">14</ns0:text>
+<ns0:line x1="975" y1="393" x2="975" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="972" y="415" font-size="10">15</ns0:text>
+<ns0:line x1="555" y1="393" x2="975" y2="393" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="397" font-size="10">0</ns0:text>
+<ns0:line x1="555" y1="365" x2="975" y2="365" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="369" font-size="10">1</ns0:text>
+<ns0:line x1="555" y1="337" x2="975" y2="337" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="341" font-size="10">2</ns0:text>
+<ns0:line x1="555" y1="309" x2="975" y2="309" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="313" font-size="10">3</ns0:text>
+<ns0:line x1="555" y1="281" x2="975" y2="281" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="285" font-size="10">4</ns0:text>
+<ns0:line x1="555" y1="253" x2="975" y2="253" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="257" font-size="10">5</ns0:text>
+<ns0:line x1="555" y1="225" x2="975" y2="225" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="229" font-size="10">6</ns0:text>
+<ns0:line x1="555" y1="197" x2="975" y2="197" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="201" font-size="10">7</ns0:text>
+<ns0:line x1="555" y1="169" x2="975" y2="169" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="173" font-size="10">8</ns0:text>
+<ns0:line x1="555" y1="141" x2="975" y2="141" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="145" font-size="10">9</ns0:text>
+<ns0:line x1="555" y1="113" x2="975" y2="113" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="117" font-size="10">10</ns0:text>
+<ns0:line x1="555" y1="85" x2="975" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="530" y="89" font-size="10">11</ns0:text>
+<ns0:text x="1050" y="57" font-size="15">M3: east-west</ns0:text>
+<ns0:line x1="1065" y1="393" x2="1065" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1062" y="415" font-size="10">0</ns0:text>
+<ns0:line x1="1093" y1="393" x2="1093" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1090" y="415" font-size="10">1</ns0:text>
+<ns0:line x1="1121" y1="393" x2="1121" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1118" y="415" font-size="10">2</ns0:text>
+<ns0:line x1="1149" y1="393" x2="1149" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1146" y="415" font-size="10">3</ns0:text>
+<ns0:line x1="1177" y1="393" x2="1177" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1174" y="415" font-size="10">4</ns0:text>
+<ns0:line x1="1205" y1="393" x2="1205" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1202" y="415" font-size="10">5</ns0:text>
+<ns0:line x1="1233" y1="393" x2="1233" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1230" y="415" font-size="10">6</ns0:text>
+<ns0:line x1="1261" y1="393" x2="1261" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1258" y="415" font-size="10">7</ns0:text>
+<ns0:line x1="1289" y1="393" x2="1289" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1286" y="415" font-size="10">8</ns0:text>
+<ns0:line x1="1317" y1="393" x2="1317" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1314" y="415" font-size="10">9</ns0:text>
+<ns0:line x1="1345" y1="393" x2="1345" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1342" y="415" font-size="10">10</ns0:text>
+<ns0:line x1="1373" y1="393" x2="1373" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1370" y="415" font-size="10">11</ns0:text>
+<ns0:line x1="1401" y1="393" x2="1401" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1398" y="415" font-size="10">12</ns0:text>
+<ns0:line x1="1429" y1="393" x2="1429" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1426" y="415" font-size="10">13</ns0:text>
+<ns0:line x1="1457" y1="393" x2="1457" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1454" y="415" font-size="10">14</ns0:text>
+<ns0:line x1="1485" y1="393" x2="1485" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1482" y="415" font-size="10">15</ns0:text>
+<ns0:line x1="1065" y1="393" x2="1485" y2="393" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="397" font-size="10">0</ns0:text>
+<ns0:line x1="1065" y1="365" x2="1485" y2="365" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="369" font-size="10">1</ns0:text>
+<ns0:line x1="1065" y1="337" x2="1485" y2="337" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="341" font-size="10">2</ns0:text>
+<ns0:line x1="1065" y1="309" x2="1485" y2="309" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="313" font-size="10">3</ns0:text>
+<ns0:line x1="1065" y1="281" x2="1485" y2="281" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="285" font-size="10">4</ns0:text>
+<ns0:line x1="1065" y1="253" x2="1485" y2="253" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="257" font-size="10">5</ns0:text>
+<ns0:line x1="1065" y1="225" x2="1485" y2="225" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="229" font-size="10">6</ns0:text>
+<ns0:line x1="1065" y1="197" x2="1485" y2="197" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="201" font-size="10">7</ns0:text>
+<ns0:line x1="1065" y1="169" x2="1485" y2="169" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="173" font-size="10">8</ns0:text>
+<ns0:line x1="1065" y1="141" x2="1485" y2="141" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="145" font-size="10">9</ns0:text>
+<ns0:line x1="1065" y1="113" x2="1485" y2="113" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="117" font-size="10">10</ns0:text>
+<ns0:line x1="1065" y1="85" x2="1485" y2="85" stroke="#ddd" stroke-width="1" stroke-linecap="round" />
+<ns0:text x="1040" y="89" font-size="10">11</ns0:text>
+<ns0:rect x="599" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="599" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="257" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="767" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1277" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="257" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="767" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1277" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="285" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="795" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1305" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="285" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="795" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1305" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="313" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="823" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1333" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="313" y="325" width="24" height="24" fill="#aaa" />
+<ns0:rect x="823" y="325" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1333" y="325" width="24" height="24" fill="#aaa" />
+<ns0:rect x="313" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="823" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1333" y="157" width="24" height="24" fill="#aaa" />
+<ns0:rect x="313" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="823" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1333" y="129" width="24" height="24" fill="#aaa" />
+<ns0:rect x="341" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="851" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1361" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="341" y="325" width="24" height="24" fill="#aaa" />
+<ns0:rect x="851" y="325" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1361" y="325" width="24" height="24" fill="#aaa" />
+<ns0:rect x="369" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="879" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1389" y="353" width="24" height="24" fill="#aaa" />
+<ns0:rect x="369" y="325" width="24" height="24" fill="#aaa" />
+<ns0:rect x="879" y="325" width="24" height="24" fill="#aaa" />
+<ns0:rect x="1389" y="325" width="24" height="24" fill="#aaa" />
+<ns0:circle cx="185" cy="169" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="695" cy="169" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="695" y1="169" x2="695" y2="141" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="695" y1="141" x2="695" y2="113" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="695" cy="113" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="185" cy="113" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="185" y1="113" x2="157" y2="113" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="695" y1="169" x2="695" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="695" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="185" cy="197" r="5" fill="white" stroke="hsl(0.0,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="185" y1="197" x2="213" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="213" y1="197" x2="241" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="241" y1="197" x2="269" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="269" y1="197" x2="297" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="297" y1="197" x2="325" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="325" y1="197" x2="353" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="353" y1="197" x2="381" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="381" y1="197" x2="409" y2="197" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:rect x="181" y="165" width="8" height="8" fill="hsl(0.0,70%,35%)" stroke="#111" />
+<ns0:text x="192" y="162" font-size="10">N1.1</ns0:text>
+<ns0:rect x="153" y="109" width="8" height="8" fill="hsl(0.0,70%,35%)" stroke="#111" />
+<ns0:text x="164" y="106" font-size="10">N1.2</ns0:text>
+<ns0:rect x="405" y="193" width="8" height="8" fill="hsl(0.0,70%,35%)" stroke="#111" />
+<ns0:text x="416" y="190" font-size="10">N1.3</ns0:text>
+<ns0:rect x="97" y="333" width="8" height="8" fill="hsl(137.5,70%,35%)" stroke="#111" />
+<ns0:text x="108" y="330" font-size="10">N2.1</ns0:text>
+<ns0:rect x="41" y="193" width="8" height="8" fill="hsl(137.5,70%,35%)" stroke="#111" />
+<ns0:text x="52" y="190" font-size="10">N2.2</ns0:text>
+<ns0:rect x="41" y="249" width="8" height="8" fill="hsl(137.5,70%,35%)" stroke="#111" />
+<ns0:text x="52" y="246" font-size="10">N2.3</ns0:text>
+<ns0:rect x="433" y="109" width="8" height="8" fill="hsl(137.5,70%,35%)" stroke="#111" />
+<ns0:text x="444" y="106" font-size="10">N2.4</ns0:text>
+<ns0:line x1="269" y1="365" x2="241" y2="365" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="241" y1="365" x2="213" y2="365" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="213" y1="365" x2="185" y2="365" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="185" y1="365" x2="157" y2="365" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="157" y1="365" x2="129" y2="365" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="129" y1="365" x2="101" y2="365" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="101" y1="365" x2="73" y2="365" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="73" cy="365" r="5" fill="white" stroke="hsl(275.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="583" cy="365" r="5" fill="white" stroke="hsl(275.0,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="583" y1="365" x2="583" y2="337" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="583" cy="337" r="5" fill="white" stroke="hsl(275.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="73" cy="337" r="5" fill="white" stroke="hsl(275.0,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="73" y1="337" x2="45" y2="337" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:rect x="41" y="333" width="8" height="8" fill="hsl(275.0,70%,35%)" stroke="#111" />
+<ns0:text x="52" y="330" font-size="10">N3.1</ns0:text>
+<ns0:rect x="265" y="361" width="8" height="8" fill="hsl(275.0,70%,35%)" stroke="#111" />
+<ns0:text x="276" y="358" font-size="10">N3.2</ns0:text>
+<ns0:circle cx="381" cy="141" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="891" cy="141" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="891" y1="141" x2="891" y2="169" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="891" y1="169" x2="891" y2="197" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="891" y1="197" x2="891" y2="225" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="891" y1="225" x2="891" y2="253" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="891" y1="253" x2="891" y2="281" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="891" y1="281" x2="891" y2="309" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="891" cy="309" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="381" cy="309" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="891" cy="281" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="1401" cy="281" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="1401" y1="281" x2="1373" y2="281" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="1373" y1="281" x2="1345" y2="281" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="1345" y1="281" x2="1317" y2="281" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="1317" cy="281" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="807" cy="281" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="807" y1="281" x2="807" y2="253" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="807" y1="253" x2="807" y2="225" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="807" cy="225" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="297" cy="225" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="1401" y1="281" x2="1429" y2="281" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="1429" y1="281" x2="1457" y2="281" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="1457" cy="281" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="947" cy="281" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="947" y1="281" x2="947" y2="253" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="947" y1="253" x2="947" y2="225" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="947" cy="225" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="437" cy="225" r="5" fill="white" stroke="hsl(52.5,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="437" y1="225" x2="465" y2="225" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:rect x="461" y="221" width="8" height="8" fill="hsl(52.5,70%,35%)" stroke="#111" />
+<ns0:text x="472" y="218" font-size="10">N4.1</ns0:text>
+<ns0:rect x="377" y="305" width="8" height="8" fill="hsl(52.5,70%,35%)" stroke="#111" />
+<ns0:text x="388" y="302" font-size="10">N4.2</ns0:text>
+<ns0:rect x="293" y="221" width="8" height="8" fill="hsl(52.5,70%,35%)" stroke="#111" />
+<ns0:text x="304" y="218" font-size="10">N4.3</ns0:text>
+<ns0:rect x="377" y="137" width="8" height="8" fill="hsl(52.5,70%,35%)" stroke="#111" />
+<ns0:text x="388" y="134" font-size="10">N4.4</ns0:text>
+<ns0:rect x="237" y="277" width="8" height="8" fill="hsl(190.0,70%,35%)" stroke="#111" />
+<ns0:text x="248" y="274" font-size="10">N5.1</ns0:text>
+<ns0:rect x="433" y="305" width="8" height="8" fill="hsl(190.0,70%,35%)" stroke="#111" />
+<ns0:text x="444" y="302" font-size="10">N5.2</ns0:text>
+<ns0:rect x="321" y="305" width="8" height="8" fill="hsl(327.5,70%,35%)" stroke="#111" />
+<ns0:text x="332" y="302" font-size="10">N6.1</ns0:text>
+<ns0:rect x="209" y="333" width="8" height="8" fill="hsl(327.5,70%,35%)" stroke="#111" />
+<ns0:text x="220" y="330" font-size="10">N6.2</ns0:text>
+<ns0:rect x="97" y="221" width="8" height="8" fill="hsl(327.5,70%,35%)" stroke="#111" />
+<ns0:text x="108" y="218" font-size="10">N6.3</ns0:text>
+<ns0:circle cx="353" cy="225" r="5" fill="white" stroke="hsl(105.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="863" cy="225" r="5" fill="white" stroke="hsl(105.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="863" cy="225" r="5" fill="white" stroke="hsl(105.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="1373" cy="225" r="5" fill="white" stroke="hsl(105.0,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="1373" y1="225" x2="1345" y2="225" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="1345" y1="225" x2="1317" y2="225" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="1317" y1="225" x2="1289" y2="225" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="1289" y1="225" x2="1261" y2="225" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="1261" y1="225" x2="1233" y2="225" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="1233" y1="225" x2="1205" y2="225" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="1205" cy="225" r="5" fill="white" stroke="hsl(105.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="695" cy="225" r="5" fill="white" stroke="hsl(105.0,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="695" y1="225" x2="695" y2="253" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="695" y1="253" x2="695" y2="281" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="695" y1="281" x2="695" y2="309" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="695" y1="309" x2="695" y2="337" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="695" y1="337" x2="695" y2="365" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="695" y1="365" x2="695" y2="393" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="695" cy="393" r="5" fill="white" stroke="hsl(105.0,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="185" cy="393" r="5" fill="white" stroke="hsl(105.0,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="185" y1="393" x2="157" y2="393" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:rect x="349" y="221" width="8" height="8" fill="hsl(105.0,70%,35%)" stroke="#111" />
+<ns0:text x="360" y="218" font-size="10">N7.1</ns0:text>
+<ns0:rect x="153" y="389" width="8" height="8" fill="hsl(105.0,70%,35%)" stroke="#111" />
+<ns0:text x="164" y="386" font-size="10">N7.2</ns0:text>
+<ns0:line x1="213" y1="393" x2="241" y2="393" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="241" y1="393" x2="269" y2="393" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="269" y1="393" x2="297" y2="393" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="297" y1="393" x2="325" y2="393" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="325" y1="393" x2="353" y2="393" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="353" y1="393" x2="381" y2="393" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="381" y1="393" x2="409" y2="393" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="409" cy="393" r="5" fill="white" stroke="hsl(242.6,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="919" cy="393" r="5" fill="white" stroke="hsl(242.6,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="919" y1="393" x2="919" y2="365" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="365" x2="919" y2="337" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="337" x2="919" y2="309" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="309" x2="919" y2="281" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="281" x2="919" y2="253" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="253" x2="919" y2="225" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="225" x2="919" y2="197" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="197" x2="919" y2="169" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="169" x2="919" y2="141" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="141" x2="919" y2="113" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="919" y1="113" x2="919" y2="85" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="919" cy="85" r="5" fill="white" stroke="hsl(242.6,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="409" cy="85" r="5" fill="white" stroke="hsl(242.6,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="409" y1="85" x2="381" y2="85" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:rect x="209" y="389" width="8" height="8" fill="hsl(242.6,70%,35%)" stroke="#111" />
+<ns0:text x="220" y="386" font-size="10">N8.1</ns0:text>
+<ns0:rect x="377" y="81" width="8" height="8" fill="hsl(242.6,70%,35%)" stroke="#111" />
+<ns0:text x="388" y="78" font-size="10">N8.2</ns0:text>
+<ns0:circle cx="129" cy="169" r="5" fill="white" stroke="hsl(20.1,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="639" cy="169" r="5" fill="white" stroke="hsl(20.1,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="639" y1="169" x2="639" y2="141" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="639" cy="141" r="5" fill="white" stroke="hsl(20.1,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="129" cy="141" r="5" fill="white" stroke="hsl(20.1,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="129" y1="141" x2="157" y2="141" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="157" y1="141" x2="185" y2="141" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="185" y1="141" x2="213" y2="141" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="213" y1="141" x2="241" y2="141" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="241" cy="141" r="5" fill="white" stroke="hsl(20.1,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="751" cy="141" r="5" fill="white" stroke="hsl(20.1,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="751" y1="141" x2="751" y2="113" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:circle cx="751" cy="113" r="5" fill="white" stroke="hsl(20.1,70%,35%)" stroke-width="2.5" />
+<ns0:circle cx="241" cy="113" r="5" fill="white" stroke="hsl(20.1,70%,35%)" stroke-width="2.5" />
+<ns0:line x1="241" y1="113" x2="269" y2="113" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="269" y1="113" x2="297" y2="113" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:line x1="297" y1="113" x2="325" y2="113" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:rect x="321" y="109" width="8" height="8" fill="hsl(20.1,70%,35%)" stroke="#111" />
+<ns0:text x="332" y="106" font-size="10">N9.1</ns0:text>
+<ns0:rect x="125" y="165" width="8" height="8" fill="hsl(20.1,70%,35%)" stroke="#111" />
+<ns0:text x="136" y="162" font-size="10">N9.2</ns0:text>
+<ns0:rect x="237" y="137" width="8" height="8" fill="hsl(20.1,70%,35%)" stroke="#111" />
+<ns0:text x="248" y="134" font-size="10">N9.3</ns0:text>
+<ns0:text x="20" y="463" font-size="12">Squares: pins | Rings: vias | Grey: blocked points</ns0:text>
+<ns0:line x1="25" y1="479" x2="49" y2="479" stroke="hsl(0.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="58" y="483" font-size="12">N1</ns0:text>
+<ns0:text x="140" y="483" font-size="12">Pins 3 | WL 12 | Vias 3</ns0:text>
+<ns0:line x1="790" y1="479" x2="814" y2="479" stroke="hsl(137.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="823" y="483" font-size="12">N2</ns0:text>
+<ns0:text x="905" y="483" font-size="12">Pins 4 | WL 0 | Vias 0</ns0:text>
+<ns0:line x1="25" y1="504" x2="49" y2="504" stroke="hsl(275.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="58" y="508" font-size="12">N3</ns0:text>
+<ns0:text x="140" y="508" font-size="12">Pins 2 | WL 9 | Vias 2</ns0:text>
+<ns0:line x1="790" y1="504" x2="814" y2="504" stroke="hsl(52.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="823" y="508" font-size="12">N4</ns0:text>
+<ns0:text x="905" y="508" font-size="12">Pins 4 | WL 16 | Vias 7</ns0:text>
+<ns0:line x1="25" y1="529" x2="49" y2="529" stroke="hsl(190.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="58" y="533" font-size="12">N5</ns0:text>
+<ns0:text x="140" y="533" font-size="12">Pins 2 | WL 0 | Vias 0</ns0:text>
+<ns0:line x1="790" y1="529" x2="814" y2="529" stroke="hsl(327.5,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="823" y="533" font-size="12">N6</ns0:text>
+<ns0:text x="905" y="533" font-size="12">Pins 3 | WL 0 | Vias 0</ns0:text>
+<ns0:line x1="25" y1="554" x2="49" y2="554" stroke="hsl(105.0,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="58" y="558" font-size="12">N7</ns0:text>
+<ns0:text x="140" y="558" font-size="12">Pins 2 | WL 13 | Vias 4</ns0:text>
+<ns0:line x1="790" y1="554" x2="814" y2="554" stroke="hsl(242.6,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="823" y="558" font-size="12">N8</ns0:text>
+<ns0:text x="905" y="558" font-size="12">Pins 2 | WL 19 | Vias 2</ns0:text>
+<ns0:line x1="25" y1="579" x2="49" y2="579" stroke="hsl(20.1,70%,35%)" stroke-width="4" stroke-linecap="round" />
+<ns0:text x="58" y="583" font-size="12">N9</ns0:text>
+<ns0:text x="140" y="583" font-size="12">Pins 3 | WL 9 | Vias 4</ns0:text>
+</ns0:svg>

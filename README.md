@@ -72,4 +72,31 @@ cases are not included in the supplied grader.
 - `results/`: routing outputs, sample drawings, and measured statistics.
 
 Runtime measurements in `results/summary.json` identify the machine used.
-Alternative-method experiments and slide decks are not included.
+
+## Alternatives and analysis
+
+```bash
+python3 experiments/run_experiments.py --attempts 80
+python3 experiments/report_analysis.py
+```
+
+The experiments compare Dijkstra, A*, five layers, and diagonal moves. A* keeps the original rules. The layer
+and diagonal experiments change the model and remain outside `run.py`.
+See `experiments/README.md` for definitions, controls and measurements.
+
+## Decks and review
+
+- `slides.pdf`: full 28-slide deck.
+- `presentation.pdf`: 9-slide talk deck.
+- `REFERENCES.md`: published approaches and source links.
+- `AI_USE.md`: assistance disclosure.
+
+After rerunning the experiments, the PDFs can be rebuilt from the new results:
+
+```bash
+python3 -m pip install reportlab
+python3 experiments/build_slides.py
+```
+
+ReportLab is needed only to rebuild the PDF decks. The router, grader, drawing
+command and measurement experiments require no external Python packages.

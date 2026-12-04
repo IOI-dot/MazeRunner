@@ -1,0 +1,135 @@
+{
+  "stats": {
+    "success": true,
+    "attempts": 1,
+    "ripups": 0,
+    "total_labels": 681,
+    "total_expanded": 681,
+    "seconds": 0.00389,
+    "layers": 3,
+    "diagonal": true,
+    "wirelength": 16.899495,
+    "vias": 0,
+    "cost": 16.899495,
+    "net_order": [
+      "T"
+    ],
+    "branch_counts": {
+      "T": [
+        {
+          "labelled": 226,
+          "expanded": 226
+        },
+        {
+          "labelled": 227,
+          "expanded": 227
+        },
+        {
+          "labelled": 228,
+          "expanded": 228
+        }
+      ]
+    },
+    "max_layer_used": 1,
+    "width": 10,
+    "height": 8,
+    "nets": 1,
+    "via_cost": 2,
+    "original_rules_valid": null
+  },
+  "routes": {
+    "T": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          2,
+          1
+        ],
+        [
+          7,
+          3,
+          1
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          4,
+          6,
+          1
+        ]
+      ],
+      [
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          8,
+          6,
+          1
+        ]
+      ]
+    ]
+  }
+}

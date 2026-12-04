@@ -1,0 +1,179 @@
+{
+  "dijkstra": {
+    "branches": {
+      "N3": [
+        {
+          "labelled": 515,
+          "expanded": 515
+        }
+      ],
+      "N7": [
+        {
+          "labelled": 504,
+          "expanded": 504
+        }
+      ],
+      "N1": [
+        {
+          "labelled": 487,
+          "expanded": 487
+        },
+        {
+          "labelled": 488,
+          "expanded": 488
+        }
+      ],
+      "N9": [
+        {
+          "labelled": 474,
+          "expanded": 474
+        },
+        {
+          "labelled": 475,
+          "expanded": 475
+        }
+      ],
+      "N8": [
+        {
+          "labelled": 459,
+          "expanded": 459
+        }
+      ],
+      "N4": [
+        {
+          "labelled": 439,
+          "expanded": 439
+        },
+        {
+          "labelled": 441,
+          "expanded": 441
+        },
+        {
+          "labelled": 442,
+          "expanded": 442
+        }
+      ],
+      "N5": [
+        {
+          "labelled": 406,
+          "expanded": 406
+        }
+      ],
+      "N2": [
+        {
+          "labelled": 389,
+          "expanded": 389
+        },
+        {
+          "labelled": 390,
+          "expanded": 390
+        },
+        {
+          "labelled": 391,
+          "expanded": 391
+        }
+      ],
+      "N6": [
+        {
+          "labelled": 340,
+          "expanded": 340
+        },
+        {
+          "labelled": 343,
+          "expanded": 343
+        }
+      ]
+    },
+    "labels": 6983,
+    "expanded": 6983
+  },
+  "astar": {
+    "branches": {
+      "N3": [
+        {
+          "labelled": 73,
+          "expanded": 35
+        }
+      ],
+      "N7": [
+        {
+          "labelled": 230,
+          "expanded": 164
+        }
+      ],
+      "N1": [
+        {
+          "labelled": 30,
+          "expanded": 14
+        },
+        {
+          "labelled": 38,
+          "expanded": 20
+        }
+      ],
+      "N9": [
+        {
+          "labelled": 19,
+          "expanded": 11
+        },
+        {
+          "labelled": 24,
+          "expanded": 11
+        }
+      ],
+      "N8": [
+        {
+          "labelled": 148,
+          "expanded": 87
+        }
+      ],
+      "N4": [
+        {
+          "labelled": 28,
+          "expanded": 14
+        },
+        {
+          "labelled": 72,
+          "expanded": 46
+        },
+        {
+          "labelled": 80,
+          "expanded": 49
+        }
+      ],
+      "N5": [
+        {
+          "labelled": 69,
+          "expanded": 44
+        }
+      ],
+      "N2": [
+        {
+          "labelled": 274,
+          "expanded": 239
+        },
+        {
+          "labelled": 36,
+          "expanded": 6
+        },
+        {
+          "labelled": 49,
+          "expanded": 12
+        }
+      ],
+      "N6": [
+        {
+          "labelled": 33,
+          "expanded": 21
+        },
+        {
+          "labelled": 29,
+          "expanded": 10
+        }
+      ]
+    },
+    "labels": 1232,
+    "expanded": 783
+  },
+  "comparison": "One replay of the selected bus order and pin order. Both searches reproduce identical branches."
+}

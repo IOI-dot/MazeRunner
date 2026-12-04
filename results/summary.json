@@ -1,8 +1,8 @@
 {
   "machine": {
-    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
-    "cpu": "AMD EPYC 9V45 96-Core Processor",
-    "python": "3.12.16"
+    "system": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "cpu": "AMD Ryzen 5 7535HS with Radeon Graphics",
+    "python": "3.13.5"
   },
   "cases": {
     "open": {
@@ -21,7 +21,7 @@
         ]
       },
       "total_labels": 144,
-      "seconds": 0.0003
+      "seconds": 0.0004
     },
     "block": {
       "wirelength": 7,
@@ -39,7 +39,7 @@
         ]
       },
       "total_labels": 197,
-      "seconds": 0.0004
+      "seconds": 0.0005
     },
     "tree": {
       "wirelength": 16,
@@ -59,7 +59,7 @@
         ]
       },
       "total_labels": 681,
-      "seconds": 0.0011
+      "seconds": 0.0015
     },
     "multi": {
       "wirelength": 73,
@@ -101,7 +101,7 @@
         ]
       },
       "total_labels": 314940,
-      "seconds": 0.4754,
+      "seconds": 0.7177,
       "reference_cost": 130,
       "bound": 149.5
     },
@@ -160,7 +160,7 @@
         ]
       },
       "total_labels": 1254248,
-      "seconds": 1.9406,
+      "seconds": 2.8016,
       "reference_cost": 232,
       "bound": 266.8
     },
@@ -219,7 +219,7 @@
         ]
       },
       "total_labels": 1299386,
-      "seconds": 2.151
+      "seconds": 2.8721
     },
     "bus_via5": {
       "wirelength": 132,
@@ -276,7 +276,7 @@
         ]
       },
       "total_labels": 1282412,
-      "seconds": 2.0563
+      "seconds": 2.9955
     }
   }
 }

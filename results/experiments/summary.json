@@ -1,0 +1,2885 @@
+{
+  "machine": {
+    "system": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "cpu": "AMD Ryzen 5 7535HS with Radeon Graphics",
+    "python": "3.13.5"
+  },
+  "attempts": 80,
+  "seed": 3304,
+  "cases": {
+    "block": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 197,
+        "total_expanded": 197,
+        "seconds": 0.0006,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 7.0,
+        "vias": 4,
+        "cost": 15.0,
+        "net_order": [
+          "B"
+        ],
+        "branch_counts": {
+          "B": [
+            {
+              "labelled": 197,
+              "expanded": 197
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 10,
+        "height": 7,
+        "nets": 1,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 80,
+        "total_expanded": 49,
+        "seconds": 0.0002,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 7.0,
+        "vias": 4,
+        "cost": 15.0,
+        "net_order": [
+          "B"
+        ],
+        "branch_counts": {
+          "B": [
+            {
+              "labelled": 80,
+              "expanded": 49
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 10,
+        "height": 7,
+        "nets": 1,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 337,
+        "total_expanded": 337,
+        "seconds": 0.00083,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 7.0,
+        "vias": 4,
+        "cost": 15.0,
+        "net_order": [
+          "B"
+        ],
+        "branch_counts": {
+          "B": [
+            {
+              "labelled": 337,
+              "expanded": 337
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 10,
+        "height": 7,
+        "nets": 1,
+        "via_cost": 2,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 197,
+        "total_expanded": 197,
+        "seconds": 0.00128,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 8.656854,
+        "vias": 2,
+        "cost": 12.656854,
+        "net_order": [
+          "B"
+        ],
+        "branch_counts": {
+          "B": [
+            {
+              "labelled": 197,
+              "expanded": 197
+            }
+          ]
+        },
+        "max_layer_used": 2,
+        "width": 10,
+        "height": 7,
+        "nets": 1,
+        "via_cost": 2,
+        "original_rules_valid": null
+      }
+    },
+    "bus": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 473,
+        "total_labels": 429036,
+        "total_expanded": 429036,
+        "seconds": 0.98252,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 128.0,
+        "vias": 34,
+        "cost": 196.0,
+        "net_order": [
+          "N3",
+          "N7",
+          "N1",
+          "N9",
+          "N8",
+          "N4",
+          "N5",
+          "N2",
+          "N6"
+        ],
+        "branch_counts": {
+          "N3": [
+            {
+              "labelled": 515,
+              "expanded": 515
+            }
+          ],
+          "N7": [
+            {
+              "labelled": 504,
+              "expanded": 504
+            }
+          ],
+          "N1": [
+            {
+              "labelled": 487,
+              "expanded": 487
+            },
+            {
+              "labelled": 488,
+              "expanded": 488
+            }
+          ],
+          "N9": [
+            {
+              "labelled": 474,
+              "expanded": 474
+            },
+            {
+              "labelled": 475,
+              "expanded": 475
+            }
+          ],
+          "N8": [
+            {
+              "labelled": 459,
+              "expanded": 459
+            }
+          ],
+          "N4": [
+            {
+              "labelled": 439,
+              "expanded": 439
+            },
+            {
+              "labelled": 441,
+              "expanded": 441
+            },
+            {
+              "labelled": 442,
+              "expanded": 442
+            }
+          ],
+          "N5": [
+            {
+              "labelled": 406,
+              "expanded": 406
+            }
+          ],
+          "N2": [
+            {
+              "labelled": 389,
+              "expanded": 389
+            },
+            {
+              "labelled": 390,
+              "expanded": 390
+            },
+            {
+              "labelled": 391,
+              "expanded": 391
+            }
+          ],
+          "N6": [
+            {
+              "labelled": 340,
+              "expanded": 340
+            },
+            {
+              "labelled": 343,
+              "expanded": 343
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 16,
+        "height": 12,
+        "nets": 9,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 473,
+        "total_labels": 88492,
+        "total_expanded": 60653,
+        "seconds": 0.1851,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 128.0,
+        "vias": 34,
+        "cost": 196.0,
+        "net_order": [
+          "N3",
+          "N7",
+          "N1",
+          "N9",
+          "N8",
+          "N4",
+          "N5",
+          "N2",
+          "N6"
+        ],
+        "branch_counts": {
+          "N3": [
+            {
+              "labelled": 73,
+              "expanded": 35
+            }
+          ],
+          "N7": [
+            {
+              "labelled": 230,
+              "expanded": 164
+            }
+          ],
+          "N1": [
+            {
+              "labelled": 30,
+              "expanded": 14
+            },
+            {
+              "labelled": 38,
+              "expanded": 20
+            }
+          ],
+          "N9": [
+            {
+              "labelled": 19,
+              "expanded": 11
+            },
+            {
+              "labelled": 24,
+              "expanded": 11
+            }
+          ],
+          "N8": [
+            {
+              "labelled": 148,
+              "expanded": 87
+            }
+          ],
+          "N4": [
+            {
+              "labelled": 28,
+              "expanded": 14
+            },
+            {
+              "labelled": 72,
+              "expanded": 46
+            },
+            {
+              "labelled": 80,
+              "expanded": 49
+            }
+          ],
+          "N5": [
+            {
+              "labelled": 69,
+              "expanded": 44
+            }
+          ],
+          "N2": [
+            {
+              "labelled": 274,
+              "expanded": 239
+            },
+            {
+              "labelled": 36,
+              "expanded": 6
+            },
+            {
+              "labelled": 49,
+              "expanded": 12
+            }
+          ],
+          "N6": [
+            {
+              "labelled": 33,
+              "expanded": 21
+            },
+            {
+              "labelled": 29,
+              "expanded": 10
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 16,
+        "height": 12,
+        "nets": 9,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 473,
+        "total_labels": 767377,
+        "total_expanded": 767377,
+        "seconds": 1.91053,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 128.0,
+        "vias": 34,
+        "cost": 196.0,
+        "net_order": [
+          "N3",
+          "N7",
+          "N1",
+          "N9",
+          "N8",
+          "N4",
+          "N5",
+          "N2",
+          "N6"
+        ],
+        "branch_counts": {
+          "N3": [
+            {
+              "labelled": 875,
+              "expanded": 875
+            }
+          ],
+          "N7": [
+            {
+              "labelled": 864,
+              "expanded": 864
+            }
+          ],
+          "N1": [
+            {
+              "labelled": 847,
+              "expanded": 847
+            },
+            {
+              "labelled": 848,
+              "expanded": 848
+            }
+          ],
+          "N9": [
+            {
+              "labelled": 834,
+              "expanded": 834
+            },
+            {
+              "labelled": 835,
+              "expanded": 835
+            }
+          ],
+          "N8": [
+            {
+              "labelled": 819,
+              "expanded": 819
+            }
+          ],
+          "N4": [
+            {
+              "labelled": 799,
+              "expanded": 799
+            },
+            {
+              "labelled": 801,
+              "expanded": 801
+            },
+            {
+              "labelled": 802,
+              "expanded": 802
+            }
+          ],
+          "N5": [
+            {
+              "labelled": 767,
+              "expanded": 767
+            }
+          ],
+          "N2": [
+            {
+              "labelled": 750,
+              "expanded": 750
+            },
+            {
+              "labelled": 751,
+              "expanded": 751
+            },
+            {
+              "labelled": 752,
+              "expanded": 752
+            }
+          ],
+          "N6": [
+            {
+              "labelled": 705,
+              "expanded": 705
+            },
+            {
+              "labelled": 708,
+              "expanded": 708
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 16,
+        "height": 12,
+        "nets": 9,
+        "via_cost": 2,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 545,
+        "total_labels": 456466,
+        "total_expanded": 456466,
+        "seconds": 2.56406,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 108.39697,
+        "vias": 15,
+        "cost": 138.39697,
+        "net_order": [
+          "N9",
+          "N6",
+          "N1",
+          "N5",
+          "N4",
+          "N8",
+          "N3",
+          "N2",
+          "N7"
+        ],
+        "branch_counts": {
+          "N9": [
+            {
+              "labelled": 515,
+              "expanded": 515
+            },
+            {
+              "labelled": 516,
+              "expanded": 516
+            }
+          ],
+          "N6": [
+            {
+              "labelled": 505,
+              "expanded": 505
+            },
+            {
+              "labelled": 506,
+              "expanded": 506
+            }
+          ],
+          "N1": [
+            {
+              "labelled": 490,
+              "expanded": 490
+            },
+            {
+              "labelled": 491,
+              "expanded": 491
+            }
+          ],
+          "N5": [
+            {
+              "labelled": 476,
+              "expanded": 476
+            }
+          ],
+          "N4": [
+            {
+              "labelled": 468,
+              "expanded": 468
+            },
+            {
+              "labelled": 469,
+              "expanded": 469
+            },
+            {
+              "labelled": 470,
+              "expanded": 470
+            }
+          ],
+          "N8": [
+            {
+              "labelled": 440,
+              "expanded": 440
+            }
+          ],
+          "N3": [
+            {
+              "labelled": 418,
+              "expanded": 418
+            }
+          ],
+          "N2": [
+            {
+              "labelled": 409,
+              "expanded": 409
+            },
+            {
+              "labelled": 410,
+              "expanded": 410
+            },
+            {
+              "labelled": 411,
+              "expanded": 411
+            }
+          ],
+          "N7": [
+            {
+              "labelled": 360,
+              "expanded": 360
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 16,
+        "height": 12,
+        "nets": 9,
+        "via_cost": 2,
+        "original_rules_valid": null
+      }
+    },
+    "multi": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 253,
+        "total_labels": 108350,
+        "total_expanded": 108350,
+        "seconds": 0.24425,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 79.0,
+        "vias": 24,
+        "cost": 127.0,
+        "net_order": [
+          "N5",
+          "N4",
+          "N2",
+          "N1",
+          "N6",
+          "N3"
+        ],
+        "branch_counts": {
+          "N5": [
+            {
+              "labelled": 226,
+              "expanded": 226
+            },
+            {
+              "labelled": 227,
+              "expanded": 227
+            },
+            {
+              "labelled": 228,
+              "expanded": 228
+            }
+          ],
+          "N4": [
+            {
+              "labelled": 208,
+              "expanded": 208
+            },
+            {
+              "labelled": 211,
+              "expanded": 211
+            }
+          ],
+          "N2": [
+            {
+              "labelled": 192,
+              "expanded": 192
+            }
+          ],
+          "N1": [
+            {
+              "labelled": 185,
+              "expanded": 185
+            }
+          ],
+          "N6": [
+            {
+              "labelled": 162,
+              "expanded": 162
+            }
+          ],
+          "N3": [
+            {
+              "labelled": 152,
+              "expanded": 152
+            },
+            {
+              "labelled": 153,
+              "expanded": 153
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 10,
+        "height": 8,
+        "nets": 6,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 253,
+        "total_labels": 36260,
+        "total_expanded": 25069,
+        "seconds": 0.07723,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 79.0,
+        "vias": 24,
+        "cost": 127.0,
+        "net_order": [
+          "N5",
+          "N4",
+          "N2",
+          "N1",
+          "N6",
+          "N3"
+        ],
+        "branch_counts": {
+          "N5": [
+            {
+              "labelled": 56,
+              "expanded": 27
+            },
+            {
+              "labelled": 30,
+              "expanded": 12
+            },
+            {
+              "labelled": 33,
+              "expanded": 11
+            }
+          ],
+          "N4": [
+            {
+              "labelled": 27,
+              "expanded": 14
+            },
+            {
+              "labelled": 139,
+              "expanded": 83
+            }
+          ],
+          "N2": [
+            {
+              "labelled": 15,
+              "expanded": 9
+            }
+          ],
+          "N1": [
+            {
+              "labelled": 111,
+              "expanded": 89
+            }
+          ],
+          "N6": [
+            {
+              "labelled": 61,
+              "expanded": 47
+            }
+          ],
+          "N3": [
+            {
+              "labelled": 124,
+              "expanded": 107
+            },
+            {
+              "labelled": 77,
+              "expanded": 51
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 10,
+        "height": 8,
+        "nets": 6,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 253,
+        "total_labels": 193124,
+        "total_expanded": 193124,
+        "seconds": 0.45395,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 72.0,
+        "vias": 26,
+        "cost": 124.0,
+        "net_order": [
+          "N5",
+          "N4",
+          "N2",
+          "N1",
+          "N6",
+          "N3"
+        ],
+        "branch_counts": {
+          "N5": [
+            {
+              "labelled": 386,
+              "expanded": 386
+            },
+            {
+              "labelled": 387,
+              "expanded": 387
+            },
+            {
+              "labelled": 388,
+              "expanded": 388
+            }
+          ],
+          "N4": [
+            {
+              "labelled": 368,
+              "expanded": 368
+            },
+            {
+              "labelled": 371,
+              "expanded": 371
+            }
+          ],
+          "N2": [
+            {
+              "labelled": 352,
+              "expanded": 352
+            }
+          ],
+          "N1": [
+            {
+              "labelled": 345,
+              "expanded": 345
+            }
+          ],
+          "N6": [
+            {
+              "labelled": 322,
+              "expanded": 322
+            }
+          ],
+          "N3": [
+            {
+              "labelled": 312,
+              "expanded": 312
+            },
+            {
+              "labelled": 313,
+              "expanded": 313
+            }
+          ]
+        },
+        "max_layer_used": 4,
+        "width": 10,
+        "height": 8,
+        "nets": 6,
+        "via_cost": 2,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 316,
+        "total_labels": 118105,
+        "total_expanded": 118105,
+        "seconds": 0.66918,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 52.627417,
+        "vias": 9,
+        "cost": 70.627417,
+        "net_order": [
+          "N5",
+          "N2",
+          "N6",
+          "N3",
+          "N4",
+          "N1"
+        ],
+        "branch_counts": {
+          "N5": [
+            {
+              "labelled": 226,
+              "expanded": 226
+            },
+            {
+              "labelled": 227,
+              "expanded": 227
+            },
+            {
+              "labelled": 228,
+              "expanded": 228
+            }
+          ],
+          "N2": [
+            {
+              "labelled": 211,
+              "expanded": 211
+            }
+          ],
+          "N6": [
+            {
+              "labelled": 206,
+              "expanded": 206
+            }
+          ],
+          "N3": [
+            {
+              "labelled": 202,
+              "expanded": 202
+            },
+            {
+              "labelled": 203,
+              "expanded": 203
+            }
+          ],
+          "N4": [
+            {
+              "labelled": 179,
+              "expanded": 179
+            },
+            {
+              "labelled": 180,
+              "expanded": 180
+            }
+          ],
+          "N1": [
+            {
+              "labelled": 153,
+              "expanded": 153
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 10,
+        "height": 8,
+        "nets": 6,
+        "via_cost": 2,
+        "original_rules_valid": null
+      }
+    },
+    "open": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 144,
+        "total_expanded": 144,
+        "seconds": 0.00043,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 8.0,
+        "vias": 2,
+        "cost": 14.0,
+        "net_order": [
+          "A"
+        ],
+        "branch_counts": {
+          "A": [
+            {
+              "labelled": 144,
+              "expanded": 144
+            }
+          ]
+        },
+        "max_layer_used": 2,
+        "width": 8,
+        "height": 6,
+        "nets": 1,
+        "via_cost": 3,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 94,
+        "total_expanded": 50,
+        "seconds": 0.00019,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 8.0,
+        "vias": 2,
+        "cost": 14.0,
+        "net_order": [
+          "A"
+        ],
+        "branch_counts": {
+          "A": [
+            {
+              "labelled": 94,
+              "expanded": 50
+            }
+          ]
+        },
+        "max_layer_used": 2,
+        "width": 8,
+        "height": 6,
+        "nets": 1,
+        "via_cost": 3,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 240,
+        "total_expanded": 240,
+        "seconds": 0.0007,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 8.0,
+        "vias": 2,
+        "cost": 14.0,
+        "net_order": [
+          "A"
+        ],
+        "branch_counts": {
+          "A": [
+            {
+              "labelled": 240,
+              "expanded": 240
+            }
+          ]
+        },
+        "max_layer_used": 2,
+        "width": 8,
+        "height": 6,
+        "nets": 1,
+        "via_cost": 3,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 144,
+        "total_expanded": 144,
+        "seconds": 0.00101,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 6.242641,
+        "vias": 0,
+        "cost": 6.242641,
+        "net_order": [
+          "A"
+        ],
+        "branch_counts": {
+          "A": [
+            {
+              "labelled": 144,
+              "expanded": 144
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 8,
+        "height": 6,
+        "nets": 1,
+        "via_cost": 3,
+        "original_rules_valid": null
+      }
+    },
+    "tree": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 681,
+        "total_expanded": 681,
+        "seconds": 0.00172,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 16.0,
+        "vias": 2,
+        "cost": 20.0,
+        "net_order": [
+          "T"
+        ],
+        "branch_counts": {
+          "T": [
+            {
+              "labelled": 226,
+              "expanded": 226
+            },
+            {
+              "labelled": 227,
+              "expanded": 227
+            },
+            {
+              "labelled": 228,
+              "expanded": 228
+            }
+          ]
+        },
+        "max_layer_used": 2,
+        "width": 10,
+        "height": 8,
+        "nets": 1,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 134,
+        "total_expanded": 63,
+        "seconds": 0.00029,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 16.0,
+        "vias": 2,
+        "cost": 20.0,
+        "net_order": [
+          "T"
+        ],
+        "branch_counts": {
+          "T": [
+            {
+              "labelled": 18,
+              "expanded": 8
+            },
+            {
+              "labelled": 94,
+              "expanded": 52
+            },
+            {
+              "labelled": 22,
+              "expanded": 3
+            }
+          ]
+        },
+        "max_layer_used": 2,
+        "width": 10,
+        "height": 8,
+        "nets": 1,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 1161,
+        "total_expanded": 1161,
+        "seconds": 0.0028,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 16.0,
+        "vias": 2,
+        "cost": 20.0,
+        "net_order": [
+          "T"
+        ],
+        "branch_counts": {
+          "T": [
+            {
+              "labelled": 386,
+              "expanded": 386
+            },
+            {
+              "labelled": 387,
+              "expanded": 387
+            },
+            {
+              "labelled": 388,
+              "expanded": 388
+            }
+          ]
+        },
+        "max_layer_used": 2,
+        "width": 10,
+        "height": 8,
+        "nets": 1,
+        "via_cost": 2,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 1,
+        "ripups": 0,
+        "total_labels": 681,
+        "total_expanded": 681,
+        "seconds": 0.00389,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 16.899495,
+        "vias": 0,
+        "cost": 16.899495,
+        "net_order": [
+          "T"
+        ],
+        "branch_counts": {
+          "T": [
+            {
+              "labelled": 226,
+              "expanded": 226
+            },
+            {
+              "labelled": 227,
+              "expanded": 227
+            },
+            {
+              "labelled": 228,
+              "expanded": 228
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 10,
+        "height": 8,
+        "nets": 1,
+        "via_cost": 2,
+        "original_rules_valid": null
+      }
+    },
+    "blocked12": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 237,
+        "total_labels": 70802,
+        "total_expanded": 70802,
+        "seconds": 0.1704,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 33.0,
+        "vias": 12,
+        "cost": 57.0,
+        "net_order": [
+          "B0",
+          "B1",
+          "B2"
+        ],
+        "branch_counts": {
+          "B0": [
+            {
+              "labelled": 311,
+              "expanded": 311
+            }
+          ],
+          "B1": [
+            {
+              "labelled": 295,
+              "expanded": 295
+            }
+          ],
+          "B2": [
+            {
+              "labelled": 277,
+              "expanded": 277
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 12,
+        "height": 9,
+        "nets": 3,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 237,
+        "total_labels": 25896,
+        "total_expanded": 16972,
+        "seconds": 0.05774,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 33.0,
+        "vias": 12,
+        "cost": 57.0,
+        "net_order": [
+          "B0",
+          "B1",
+          "B2"
+        ],
+        "branch_counts": {
+          "B0": [
+            {
+              "labelled": 99,
+              "expanded": 65
+            }
+          ],
+          "B1": [
+            {
+              "labelled": 115,
+              "expanded": 73
+            }
+          ],
+          "B2": [
+            {
+              "labelled": 95,
+              "expanded": 63
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 12,
+        "height": 9,
+        "nets": 3,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 237,
+        "total_labels": 122642,
+        "total_expanded": 122642,
+        "seconds": 0.30002,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 33.0,
+        "vias": 12,
+        "cost": 57.0,
+        "net_order": [
+          "B0",
+          "B1",
+          "B2"
+        ],
+        "branch_counts": {
+          "B0": [
+            {
+              "labelled": 527,
+              "expanded": 527
+            }
+          ],
+          "B1": [
+            {
+              "labelled": 511,
+              "expanded": 511
+            }
+          ],
+          "B2": [
+            {
+              "labelled": 493,
+              "expanded": 493
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 12,
+        "height": 9,
+        "nets": 3,
+        "via_cost": 2,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 237,
+        "total_labels": 71040,
+        "total_expanded": 71040,
+        "seconds": 0.44716,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 35.485281,
+        "vias": 6,
+        "cost": 47.485281,
+        "net_order": [
+          "B0",
+          "B1",
+          "B2"
+        ],
+        "branch_counts": {
+          "B0": [
+            {
+              "labelled": 311,
+              "expanded": 311
+            }
+          ],
+          "B1": [
+            {
+              "labelled": 296,
+              "expanded": 296
+            }
+          ],
+          "B2": [
+            {
+              "labelled": 281,
+              "expanded": 281
+            }
+          ]
+        },
+        "max_layer_used": 2,
+        "width": 12,
+        "height": 9,
+        "nets": 3,
+        "via_cost": 2,
+        "original_rules_valid": null
+      }
+    },
+    "rows20": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 1027,
+        "total_labels": 736320,
+        "total_expanded": 736320,
+        "seconds": 1.68719,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 247.0,
+        "vias": 0,
+        "cost": 247.0,
+        "net_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12"
+        ],
+        "branch_counts": {
+          "R0": [
+            {
+              "labelled": 816,
+              "expanded": 816
+            }
+          ],
+          "R1": [
+            {
+              "labelled": 798,
+              "expanded": 798
+            }
+          ],
+          "R2": [
+            {
+              "labelled": 780,
+              "expanded": 780
+            }
+          ],
+          "R3": [
+            {
+              "labelled": 762,
+              "expanded": 762
+            }
+          ],
+          "R4": [
+            {
+              "labelled": 744,
+              "expanded": 744
+            }
+          ],
+          "R5": [
+            {
+              "labelled": 726,
+              "expanded": 726
+            }
+          ],
+          "R6": [
+            {
+              "labelled": 708,
+              "expanded": 708
+            }
+          ],
+          "R7": [
+            {
+              "labelled": 690,
+              "expanded": 690
+            }
+          ],
+          "R8": [
+            {
+              "labelled": 672,
+              "expanded": 672
+            }
+          ],
+          "R9": [
+            {
+              "labelled": 654,
+              "expanded": 654
+            }
+          ],
+          "R10": [
+            {
+              "labelled": 636,
+              "expanded": 636
+            }
+          ],
+          "R11": [
+            {
+              "labelled": 618,
+              "expanded": 618
+            }
+          ],
+          "R12": [
+            {
+              "labelled": 600,
+              "expanded": 600
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 20,
+        "height": 14,
+        "nets": 13,
+        "via_cost": 3,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 1027,
+        "total_labels": 41600,
+        "total_expanded": 20800,
+        "seconds": 0.11338,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 247.0,
+        "vias": 0,
+        "cost": 247.0,
+        "net_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12"
+        ],
+        "branch_counts": {
+          "R0": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R1": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R2": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R3": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R4": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R5": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R6": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R7": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R8": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R9": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R10": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R11": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ],
+          "R12": [
+            {
+              "labelled": 40,
+              "expanded": 20
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 20,
+        "height": 14,
+        "nets": 13,
+        "via_cost": 3,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 1027,
+        "total_labels": 1318720,
+        "total_expanded": 1318720,
+        "seconds": 3.06701,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 247.0,
+        "vias": 0,
+        "cost": 247.0,
+        "net_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12"
+        ],
+        "branch_counts": {
+          "R0": [
+            {
+              "labelled": 1376,
+              "expanded": 1376
+            }
+          ],
+          "R1": [
+            {
+              "labelled": 1358,
+              "expanded": 1358
+            }
+          ],
+          "R2": [
+            {
+              "labelled": 1340,
+              "expanded": 1340
+            }
+          ],
+          "R3": [
+            {
+              "labelled": 1322,
+              "expanded": 1322
+            }
+          ],
+          "R4": [
+            {
+              "labelled": 1304,
+              "expanded": 1304
+            }
+          ],
+          "R5": [
+            {
+              "labelled": 1286,
+              "expanded": 1286
+            }
+          ],
+          "R6": [
+            {
+              "labelled": 1268,
+              "expanded": 1268
+            }
+          ],
+          "R7": [
+            {
+              "labelled": 1250,
+              "expanded": 1250
+            }
+          ],
+          "R8": [
+            {
+              "labelled": 1232,
+              "expanded": 1232
+            }
+          ],
+          "R9": [
+            {
+              "labelled": 1214,
+              "expanded": 1214
+            }
+          ],
+          "R10": [
+            {
+              "labelled": 1196,
+              "expanded": 1196
+            }
+          ],
+          "R11": [
+            {
+              "labelled": 1178,
+              "expanded": 1178
+            }
+          ],
+          "R12": [
+            {
+              "labelled": 1160,
+              "expanded": 1160
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 20,
+        "height": 14,
+        "nets": 13,
+        "via_cost": 3,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 1027,
+        "total_labels": 736320,
+        "total_expanded": 736320,
+        "seconds": 4.22488,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 247.0,
+        "vias": 0,
+        "cost": 247.0,
+        "net_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12"
+        ],
+        "branch_counts": {
+          "R0": [
+            {
+              "labelled": 816,
+              "expanded": 816
+            }
+          ],
+          "R1": [
+            {
+              "labelled": 798,
+              "expanded": 798
+            }
+          ],
+          "R2": [
+            {
+              "labelled": 780,
+              "expanded": 780
+            }
+          ],
+          "R3": [
+            {
+              "labelled": 762,
+              "expanded": 762
+            }
+          ],
+          "R4": [
+            {
+              "labelled": 744,
+              "expanded": 744
+            }
+          ],
+          "R5": [
+            {
+              "labelled": 726,
+              "expanded": 726
+            }
+          ],
+          "R6": [
+            {
+              "labelled": 708,
+              "expanded": 708
+            }
+          ],
+          "R7": [
+            {
+              "labelled": 690,
+              "expanded": 690
+            }
+          ],
+          "R8": [
+            {
+              "labelled": 672,
+              "expanded": 672
+            }
+          ],
+          "R9": [
+            {
+              "labelled": 654,
+              "expanded": 654
+            }
+          ],
+          "R10": [
+            {
+              "labelled": 636,
+              "expanded": 636
+            }
+          ],
+          "R11": [
+            {
+              "labelled": 618,
+              "expanded": 618
+            }
+          ],
+          "R12": [
+            {
+              "labelled": 600,
+              "expanded": 600
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 20,
+        "height": 14,
+        "nets": 13,
+        "via_cost": 3,
+        "original_rules_valid": null
+      }
+    },
+    "rows40": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 1422,
+        "total_labels": 3633120,
+        "total_expanded": 3633120,
+        "seconds": 8.57641,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 702.0,
+        "vias": 0,
+        "cost": 702.0,
+        "net_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15",
+          "R16",
+          "R17"
+        ],
+        "branch_counts": {
+          "R0": [
+            {
+              "labelled": 2846,
+              "expanded": 2846
+            }
+          ],
+          "R1": [
+            {
+              "labelled": 2808,
+              "expanded": 2808
+            }
+          ],
+          "R2": [
+            {
+              "labelled": 2770,
+              "expanded": 2770
+            }
+          ],
+          "R3": [
+            {
+              "labelled": 2732,
+              "expanded": 2732
+            }
+          ],
+          "R4": [
+            {
+              "labelled": 2694,
+              "expanded": 2694
+            }
+          ],
+          "R5": [
+            {
+              "labelled": 2656,
+              "expanded": 2656
+            }
+          ],
+          "R6": [
+            {
+              "labelled": 2618,
+              "expanded": 2618
+            }
+          ],
+          "R7": [
+            {
+              "labelled": 2580,
+              "expanded": 2580
+            }
+          ],
+          "R8": [
+            {
+              "labelled": 2542,
+              "expanded": 2542
+            }
+          ],
+          "R9": [
+            {
+              "labelled": 2504,
+              "expanded": 2504
+            }
+          ],
+          "R10": [
+            {
+              "labelled": 2466,
+              "expanded": 2466
+            }
+          ],
+          "R11": [
+            {
+              "labelled": 2428,
+              "expanded": 2428
+            }
+          ],
+          "R12": [
+            {
+              "labelled": 2390,
+              "expanded": 2390
+            }
+          ],
+          "R13": [
+            {
+              "labelled": 2352,
+              "expanded": 2352
+            }
+          ],
+          "R14": [
+            {
+              "labelled": 2314,
+              "expanded": 2314
+            }
+          ],
+          "R15": [
+            {
+              "labelled": 2276,
+              "expanded": 2276
+            }
+          ],
+          "R16": [
+            {
+              "labelled": 2238,
+              "expanded": 2238
+            }
+          ],
+          "R17": [
+            {
+              "labelled": 2200,
+              "expanded": 2200
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 40,
+        "height": 24,
+        "nets": 18,
+        "via_cost": 3,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 1422,
+        "total_labels": 115200,
+        "total_expanded": 57600,
+        "seconds": 0.3401,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 702.0,
+        "vias": 0,
+        "cost": 702.0,
+        "net_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15",
+          "R16",
+          "R17"
+        ],
+        "branch_counts": {
+          "R0": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R1": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R2": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R3": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R4": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R5": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R6": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R7": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R8": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R9": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R10": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R11": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R12": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R13": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R14": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R15": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R16": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ],
+          "R17": [
+            {
+              "labelled": 80,
+              "expanded": 40
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 40,
+        "height": 24,
+        "nets": 18,
+        "via_cost": 3,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 1422,
+        "total_labels": 6397920,
+        "total_expanded": 6397920,
+        "seconds": 15.91262,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 702.0,
+        "vias": 0,
+        "cost": 702.0,
+        "net_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15",
+          "R16",
+          "R17"
+        ],
+        "branch_counts": {
+          "R0": [
+            {
+              "labelled": 4766,
+              "expanded": 4766
+            }
+          ],
+          "R1": [
+            {
+              "labelled": 4728,
+              "expanded": 4728
+            }
+          ],
+          "R2": [
+            {
+              "labelled": 4690,
+              "expanded": 4690
+            }
+          ],
+          "R3": [
+            {
+              "labelled": 4652,
+              "expanded": 4652
+            }
+          ],
+          "R4": [
+            {
+              "labelled": 4614,
+              "expanded": 4614
+            }
+          ],
+          "R5": [
+            {
+              "labelled": 4576,
+              "expanded": 4576
+            }
+          ],
+          "R6": [
+            {
+              "labelled": 4538,
+              "expanded": 4538
+            }
+          ],
+          "R7": [
+            {
+              "labelled": 4500,
+              "expanded": 4500
+            }
+          ],
+          "R8": [
+            {
+              "labelled": 4462,
+              "expanded": 4462
+            }
+          ],
+          "R9": [
+            {
+              "labelled": 4424,
+              "expanded": 4424
+            }
+          ],
+          "R10": [
+            {
+              "labelled": 4386,
+              "expanded": 4386
+            }
+          ],
+          "R11": [
+            {
+              "labelled": 4348,
+              "expanded": 4348
+            }
+          ],
+          "R12": [
+            {
+              "labelled": 4310,
+              "expanded": 4310
+            }
+          ],
+          "R13": [
+            {
+              "labelled": 4272,
+              "expanded": 4272
+            }
+          ],
+          "R14": [
+            {
+              "labelled": 4234,
+              "expanded": 4234
+            }
+          ],
+          "R15": [
+            {
+              "labelled": 4196,
+              "expanded": 4196
+            }
+          ],
+          "R16": [
+            {
+              "labelled": 4158,
+              "expanded": 4158
+            }
+          ],
+          "R17": [
+            {
+              "labelled": 4120,
+              "expanded": 4120
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 40,
+        "height": 24,
+        "nets": 18,
+        "via_cost": 3,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 1422,
+        "total_labels": 3633120,
+        "total_expanded": 3633120,
+        "seconds": 22.00444,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 702.0,
+        "vias": 0,
+        "cost": 702.0,
+        "net_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15",
+          "R16",
+          "R17"
+        ],
+        "branch_counts": {
+          "R0": [
+            {
+              "labelled": 2846,
+              "expanded": 2846
+            }
+          ],
+          "R1": [
+            {
+              "labelled": 2808,
+              "expanded": 2808
+            }
+          ],
+          "R2": [
+            {
+              "labelled": 2770,
+              "expanded": 2770
+            }
+          ],
+          "R3": [
+            {
+              "labelled": 2732,
+              "expanded": 2732
+            }
+          ],
+          "R4": [
+            {
+              "labelled": 2694,
+              "expanded": 2694
+            }
+          ],
+          "R5": [
+            {
+              "labelled": 2656,
+              "expanded": 2656
+            }
+          ],
+          "R6": [
+            {
+              "labelled": 2618,
+              "expanded": 2618
+            }
+          ],
+          "R7": [
+            {
+              "labelled": 2580,
+              "expanded": 2580
+            }
+          ],
+          "R8": [
+            {
+              "labelled": 2542,
+              "expanded": 2542
+            }
+          ],
+          "R9": [
+            {
+              "labelled": 2504,
+              "expanded": 2504
+            }
+          ],
+          "R10": [
+            {
+              "labelled": 2466,
+              "expanded": 2466
+            }
+          ],
+          "R11": [
+            {
+              "labelled": 2428,
+              "expanded": 2428
+            }
+          ],
+          "R12": [
+            {
+              "labelled": 2390,
+              "expanded": 2390
+            }
+          ],
+          "R13": [
+            {
+              "labelled": 2352,
+              "expanded": 2352
+            }
+          ],
+          "R14": [
+            {
+              "labelled": 2314,
+              "expanded": 2314
+            }
+          ],
+          "R15": [
+            {
+              "labelled": 2276,
+              "expanded": 2276
+            }
+          ],
+          "R16": [
+            {
+              "labelled": 2238,
+              "expanded": 2238
+            }
+          ],
+          "R17": [
+            {
+              "labelled": 2200,
+              "expanded": 2200
+            }
+          ]
+        },
+        "max_layer_used": 1,
+        "width": 40,
+        "height": 24,
+        "nets": 18,
+        "via_cost": 3,
+        "original_rules_valid": null
+      }
+    },
+    "wall22": {
+      "dijkstra": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 863,
+        "total_labels": 577948,
+        "total_expanded": 577948,
+        "seconds": 1.36809,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 229.0,
+        "vias": 20,
+        "cost": 269.0,
+        "net_order": [
+          "W0",
+          "W3",
+          "W2",
+          "W5",
+          "W8",
+          "W1",
+          "L3",
+          "L1",
+          "L2",
+          "W4",
+          "W6",
+          "L0",
+          "W7"
+        ],
+        "branch_counts": {
+          "W0": [
+            {
+              "labelled": 750,
+              "expanded": 750
+            }
+          ],
+          "W3": [
+            {
+              "labelled": 722,
+              "expanded": 722
+            }
+          ],
+          "W2": [
+            {
+              "labelled": 702,
+              "expanded": 702
+            }
+          ],
+          "W5": [
+            {
+              "labelled": 682,
+              "expanded": 682
+            }
+          ],
+          "W8": [
+            {
+              "labelled": 651,
+              "expanded": 651
+            }
+          ],
+          "W1": [
+            {
+              "labelled": 631,
+              "expanded": 631
+            }
+          ],
+          "L3": [
+            {
+              "labelled": 599,
+              "expanded": 599
+            }
+          ],
+          "L1": [
+            {
+              "labelled": 595,
+              "expanded": 595
+            }
+          ],
+          "L2": [
+            {
+              "labelled": 591,
+              "expanded": 591
+            }
+          ],
+          "W4": [
+            {
+              "labelled": 586,
+              "expanded": 586
+            }
+          ],
+          "W6": [
+            {
+              "labelled": 566,
+              "expanded": 566
+            }
+          ],
+          "L0": [
+            {
+              "labelled": 536,
+              "expanded": 536
+            }
+          ],
+          "W7": [
+            {
+              "labelled": 531,
+              "expanded": 531
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 22,
+        "height": 12,
+        "nets": 13,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "astar": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 863,
+        "total_labels": 133506,
+        "total_expanded": 96340,
+        "seconds": 0.30521,
+        "layers": 3,
+        "diagonal": false,
+        "wirelength": 229.0,
+        "vias": 20,
+        "cost": 269.0,
+        "net_order": [
+          "W0",
+          "W3",
+          "W2",
+          "W5",
+          "W8",
+          "W1",
+          "L3",
+          "L1",
+          "L2",
+          "W4",
+          "W6",
+          "L0",
+          "W7"
+        ],
+        "branch_counts": {
+          "W0": [
+            {
+              "labelled": 301,
+              "expanded": 226
+            }
+          ],
+          "W3": [
+            {
+              "labelled": 44,
+              "expanded": 22
+            }
+          ],
+          "W2": [
+            {
+              "labelled": 42,
+              "expanded": 22
+            }
+          ],
+          "W5": [
+            {
+              "labelled": 305,
+              "expanded": 213
+            }
+          ],
+          "W8": [
+            {
+              "labelled": 44,
+              "expanded": 22
+            }
+          ],
+          "W1": [
+            {
+              "labelled": 229,
+              "expanded": 172
+            }
+          ],
+          "L3": [
+            {
+              "labelled": 14,
+              "expanded": 6
+            }
+          ],
+          "L1": [
+            {
+              "labelled": 14,
+              "expanded": 6
+            }
+          ],
+          "L2": [
+            {
+              "labelled": 16,
+              "expanded": 7
+            }
+          ],
+          "W4": [
+            {
+              "labelled": 39,
+              "expanded": 22
+            }
+          ],
+          "W6": [
+            {
+              "labelled": 298,
+              "expanded": 213
+            }
+          ],
+          "L0": [
+            {
+              "labelled": 16,
+              "expanded": 7
+            }
+          ],
+          "W7": [
+            {
+              "labelled": 281,
+              "expanded": 211
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 22,
+        "height": 12,
+        "nets": 13,
+        "via_cost": 2,
+        "original_rules_valid": true
+      },
+      "five_layers": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 863,
+        "total_labels": 1037642,
+        "total_expanded": 1037642,
+        "seconds": 2.54308,
+        "layers": 5,
+        "diagonal": false,
+        "wirelength": 229.0,
+        "vias": 20,
+        "cost": 269.0,
+        "net_order": [
+          "W0",
+          "W3",
+          "W2",
+          "W5",
+          "W8",
+          "W1",
+          "L3",
+          "L1",
+          "L2",
+          "W4",
+          "W6",
+          "L0",
+          "W7"
+        ],
+        "branch_counts": {
+          "W0": [
+            {
+              "labelled": 1266,
+              "expanded": 1266
+            }
+          ],
+          "W3": [
+            {
+              "labelled": 1238,
+              "expanded": 1238
+            }
+          ],
+          "W2": [
+            {
+              "labelled": 1218,
+              "expanded": 1218
+            }
+          ],
+          "W5": [
+            {
+              "labelled": 1198,
+              "expanded": 1198
+            }
+          ],
+          "W8": [
+            {
+              "labelled": 1167,
+              "expanded": 1167
+            }
+          ],
+          "W1": [
+            {
+              "labelled": 1147,
+              "expanded": 1147
+            }
+          ],
+          "L3": [
+            {
+              "labelled": 1117,
+              "expanded": 1117
+            }
+          ],
+          "L1": [
+            {
+              "labelled": 1113,
+              "expanded": 1113
+            }
+          ],
+          "L2": [
+            {
+              "labelled": 1109,
+              "expanded": 1109
+            }
+          ],
+          "W4": [
+            {
+              "labelled": 1104,
+              "expanded": 1104
+            }
+          ],
+          "W6": [
+            {
+              "labelled": 1084,
+              "expanded": 1084
+            }
+          ],
+          "L0": [
+            {
+              "labelled": 1054,
+              "expanded": 1054
+            }
+          ],
+          "W7": [
+            {
+              "labelled": 1049,
+              "expanded": 1049
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 22,
+        "height": 12,
+        "nets": 13,
+        "via_cost": 2,
+        "original_rules_valid": null
+      },
+      "diagonal": {
+        "success": true,
+        "attempts": 80,
+        "ripups": 749,
+        "total_labels": 508798,
+        "total_expanded": 508798,
+        "seconds": 3.08187,
+        "layers": 3,
+        "diagonal": true,
+        "wirelength": 218.455844,
+        "vias": 16,
+        "cost": 250.455844,
+        "net_order": [
+          "W2",
+          "L2",
+          "W5",
+          "W7",
+          "W3",
+          "W8",
+          "W1",
+          "L1",
+          "W0",
+          "W6",
+          "W4",
+          "L0",
+          "L3"
+        ],
+        "branch_counts": {
+          "W2": [
+            {
+              "labelled": 750,
+              "expanded": 750
+            }
+          ],
+          "L2": [
+            {
+              "labelled": 730,
+              "expanded": 730
+            }
+          ],
+          "W5": [
+            {
+              "labelled": 725,
+              "expanded": 725
+            }
+          ],
+          "W7": [
+            {
+              "labelled": 701,
+              "expanded": 701
+            }
+          ],
+          "W3": [
+            {
+              "labelled": 677,
+              "expanded": 677
+            }
+          ],
+          "W8": [
+            {
+              "labelled": 657,
+              "expanded": 657
+            }
+          ],
+          "W1": [
+            {
+              "labelled": 633,
+              "expanded": 633
+            }
+          ],
+          "L1": [
+            {
+              "labelled": 602,
+              "expanded": 602
+            }
+          ],
+          "W0": [
+            {
+              "labelled": 598,
+              "expanded": 598
+            }
+          ],
+          "W6": [
+            {
+              "labelled": 560,
+              "expanded": 560
+            }
+          ],
+          "W4": [
+            {
+              "labelled": 526,
+              "expanded": 526
+            }
+          ],
+          "L0": [
+            {
+              "labelled": 501,
+              "expanded": 501
+            }
+          ],
+          "L3": [
+            {
+              "labelled": 496,
+              "expanded": 496
+            }
+          ]
+        },
+        "max_layer_used": 3,
+        "width": 22,
+        "height": 12,
+        "nets": 13,
+        "via_cost": 2,
+        "original_rules_valid": null
+      }
+    }
+  }
+}
